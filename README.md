@@ -14,37 +14,37 @@ Personal study notes and hands-on implementations of deep learning algorithms ba
 
 
 
-\## Environment | 开发环境
+## Environment | 开发环境
 
 
 
-\- Python 3.11
+- Python 3.11
 
-\- PyTorch
+- PyTorch
 
-\- NumPy
+- NumPy
 
-\- Matplotlib
+- Matplotlib
 
-\- Jupyter Notebook
+- Jupyter Notebook
 
-\- VS Code
+- VS Code
 
-\- Anaconda
-
-
-
-\## Reference | 参考资料
+- Anaconda
 
 
 
-\- \[Dive into Deep Learning](https://zh.d2l.ai/)
-
-\- \[D2L Official GitHub Repository](https://github.com/d2l-ai/d2l-zh)
+## Reference | 参考资料
 
 
 
-\## Updates | 持续更新
+- \[Dive into Deep Learning](https://zh.d2l.ai/)
+
+- \[D2L Official GitHub Repository](https://github.com/d2l-ai/d2l-zh)
+
+
+
+## Updates | 持续更新
 
 
 
