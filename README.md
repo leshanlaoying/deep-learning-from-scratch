@@ -1,8 +1,8 @@
-\# Deep Learning From Scratch
+# Deep Learning From Scratch
 
 
 
-\## Introduction | 项目简介
+## Introduction | 项目简介
 
 
 
